@@ -72,14 +72,6 @@
  
 <br>
  
-> #### ⭐ More on GitHub
->
-> Browse my [full repo list](https://github.com/vaishnav-source?tab=repositories).
- 
- 
-<p align="center"><i>⭐️ Open to Data Science / AI-ML opportunities — let's connect!</i></p>
- 
----
 
 > #### ⭐ More on GitHub
 >
