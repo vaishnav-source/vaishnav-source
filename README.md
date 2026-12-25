@@ -20,15 +20,8 @@
 **Infrastructure & Tooling:**  ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![Fly.io](https://img.shields.io/badge/-Fly.io-24185B?logo=flydotio&logoColor=white) ![Render](https://img.shields.io/badge/-Render-46E3B7?logo=render&logoColor=black)
 
 
-### 📫 Get in Touch
----
-
-- 👔 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnav-j/)
-- 📧 d70vaishnavj@gmail.com
----
-
 ### 🧩 Featured Projects
-
+ 
 > #### 🎓 Student Dropout Risk
 >
 > ML system predicting student dropout risk.
@@ -36,9 +29,19 @@
 > <img src="https://skillicons.dev/icons?i=sklearn" width="34" height="34" /> <img src="https://skillicons.dev/icons?i=flask" width="34" height="34" />
 >
 > **[→ Live Demo](https://student-dropout-risk.onrender.com/)**
-
+ 
 <br>
-
+ 
+> #### 📈 VM CPU Utilization Forecasting
+>
+> Time-series forecasting of cluster CPU usage.
+>
+> <img src="https://skillicons.dev/icons?i=python" width="34" height="34" /> <img src="https://skillicons.dev/icons?i=sklearn" width="34" height="34" />
+>
+> **[→ View Code](https://github.com/vaishnav-source/vm-cpu-utilization-forecasting_challenge)**
+ 
+<br>
+ 
 > #### 🏥 Healthcare No-Show Prediction
 >
 > ML system predicting whether a patient will miss a scheduled appointment.
@@ -46,9 +49,9 @@
 > <img src="https://skillicons.dev/icons?i=python" width="34" height="34" /> <img src="https://skillicons.dev/icons?i=sklearn" width="34" height="34" /> <img src="https://skillicons.dev/icons?i=flask" width="34" height="34" />
 >
 > **[→ Live Demo](https://healthcare-x4of.onrender.com/)**
-
+ 
 <br>
-
+ 
 > #### 🛒 LTA Miner — ARM & MBA in ML
 >
 > Association Rule Mining & Market Basket Analysis.
@@ -56,8 +59,27 @@
 > <img src="https://skillicons.dev/icons?i=python" width="34" height="34" />
 >
 > **[→ Live Demo](https://lta-miner-arm-and-mba-in-ml-1.onrender.com)**
-
+ 
 <br>
+ 
+> #### 💼 Dhe Lavoro
+>
+> Job listings from Kerala IT parks in one searchable platform.
+>
+> <img src="https://skillicons.dev/icons?i=python" width="34" height="34" /> <img src="https://skillicons.dev/icons?i=flask" width="34" height="34" /> <img src="https://skillicons.dev/icons?i=react" width="34" height="34" />
+>
+> **[→ Live Demo](https://dhe-lavoro.vercel.app)**
+ 
+<br>
+ 
+> #### ⭐ More on GitHub
+>
+> Browse my [full repo list](https://github.com/vaishnav-source?tab=repositories).
+ 
+ 
+<p align="center"><i>⭐️ Open to Data Science / AI-ML opportunities — let's connect!</i></p>
+ 
+---
 
 > #### ⭐ More on GitHub
 >
@@ -65,3 +87,11 @@
 
 
 <p align="center"><i>⭐️ Open to Data Science / AI-ML opportunities — let's connect!</i></p>
+
+
+### 📫 Get in Touch
+---
+
+- 👔 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaishnav-j/)
+- 📧 d70vaishnavj@gmail.com
+---
